@@ -1,2 +1,5 @@
 gunicorn
 dash
+numpy
+pandas
+plotly[express]
